@@ -1,0 +1,1370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javier Paredes — Aviation Technology Executive | aerocxo.com</title>
+    <meta name="description" content="Javier Paredes is a senior aviation and airline technology executive with 20+ years bridging airline operations and technology transformation. Strategy, consulting, and AI-led business transformation.">
+    <meta property="og:title" content="Javier Paredes — Aviation Technology Executive">
+    <meta property="og:description" content="20+ years bridging airlines and technology — from strategy to delivery across 50+ countries.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aerocxo.com">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://aerocxo.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #1B2A4A;
+            --navy-deep: #0F1B33;
+            --navy-mid: #243556;
+            --gold: #C9A84C;
+            --gold-light: #D4B96A;
+            --gold-muted: rgba(201, 168, 76, 0.15);
+            --gold-hover: rgba(201, 168, 76, 0.08);
+            --cream: #F8F6F1;
+            --white: #FFFFFF;
+            --text-primary: #1B2A4A;
+            --text-secondary: #4A5568;
+            --text-light: #8A9AB5;
+            --border: rgba(27, 42, 74, 0.1);
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+            --shadow-md: 0 4px 24px rgba(0,0,0,0.06);
+            --shadow-gold: 0 4px 24px rgba(201, 168, 76, 0.08);
+            --radius: 8px;
+            --transition: 0.3s ease;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--text-primary);
+            background: var(--cream);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ═══════════════════════════════════════
+           NAVIGATION
+           ═══════════════════════════════════════ */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            background: rgba(27, 42, 74, 0.97);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.2);
+            transition: background var(--transition);
+        }
+
+        .nav-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 64px;
+        }
+
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .nav-brand .compass-icon { width: 32px; height: 32px; }
+
+        .nav-brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+
+        .nav-brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: var(--white);
+        }
+
+        .nav-brand-domain {
+            font-size: 0.65rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 500;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 400;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            transition: color var(--transition);
+        }
+
+        .nav-links a:hover, .nav-links a.active { color: var(--gold); }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 24px;
+            height: 2px;
+            background: var(--gold);
+            margin: 5px 0;
+            transition: var(--transition);
+        }
+
+        /* ═══════════════════════════════════════
+           HERO
+           ═══════════════════════════════════════ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(160deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-mid) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 200%;
+            background: radial-gradient(ellipse, rgba(201, 168, 76, 0.04) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* Subtle grid pattern */
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(201,168,76,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(201,168,76,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+            pointer-events: none;
+        }
+
+        .hero-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 8rem 2rem 6rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-eyebrow {
+            font-size: 0.78rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.4rem, 5vw, 3.6rem);
+            font-weight: 400;
+            color: var(--white);
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 .accent { color: var(--gold); }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 620px;
+            line-height: 1.85;
+            margin-bottom: 2.5rem;
+            font-weight: 300;
+        }
+
+        .hero-meta {
+            display: flex;
+            gap: 2.5rem;
+            flex-wrap: wrap;
+        }
+
+        .hero-meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.88rem;
+        }
+
+        .hero-meta-item svg {
+            width: 16px;
+            height: 16px;
+            stroke: var(--gold);
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        .hero-cta {
+            margin-top: 3rem;
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.85rem 2rem;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .btn-primary:hover { background: var(--gold-light); }
+
+        .btn-outline {
+            border: 1px solid rgba(201, 168, 76, 0.4);
+            color: var(--gold);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold);
+            background: var(--gold-hover);
+        }
+
+        .btn svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        /* ═══════════════════════════════════════
+           SECTION DEFAULTS
+           ═══════════════════════════════════════ */
+        section { padding: 6rem 2rem; }
+
+        .section-inner { max-width: 1100px; margin: 0 auto; }
+
+        .section-label {
+            font-size: 0.72rem;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3vw, 2.4rem);
+            font-weight: 400;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+
+        .section-intro {
+            font-size: 1.02rem;
+            color: var(--text-secondary);
+            max-width: 700px;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        /* ═══════════════════════════════════════
+           ABOUT
+           ═══════════════════════════════════════ */
+        .about {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .about-text p {
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            line-height: 1.85;
+        }
+
+        .about-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .stat-card {
+            background: var(--cream);
+            padding: 1.8rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: var(--navy);
+            font-weight: 500;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-top: 0.3rem;
+            line-height: 1.5;
+        }
+
+        /* ═══════════════════════════════════════
+           EXPERTISE — Two columns: Functional + Domain
+           ═══════════════════════════════════════ */
+        .expertise-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .expertise-column-title {
+            font-size: 0.72rem;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .expertise-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .expertise-item {
+            background: var(--white);
+            padding: 1.6rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            transition: border-color var(--transition), box-shadow var(--transition);
+        }
+
+        .expertise-item:hover {
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+        }
+
+        .expertise-item h3 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 0.4rem;
+        }
+
+        .expertise-item p {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* ═══════════════════════════════════════
+           ACHIEVEMENTS
+           ═══════════════════════════════════════ */
+        .achievements {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .achievements .section-title { color: var(--white); }
+        .achievements .section-intro { color: var(--text-light); }
+
+        .achievements-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .achievement-item {
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: var(--radius);
+            border: 1px solid rgba(201, 168, 76, 0.15);
+        }
+
+        .achievement-item .a-metric {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--gold);
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+        }
+
+        .achievement-item p {
+            font-size: 0.92rem;
+            color: var(--text-light);
+            line-height: 1.75;
+        }
+
+        /* ═══════════════════════════════════════
+           ARTICLES / INSIGHTS HUB
+           ═══════════════════════════════════════ */
+        .insights {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .insights-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 2.5rem;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .insights-header .section-intro { margin-bottom: 0; }
+
+        .insights-filters {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.5rem 1.2rem;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: transparent;
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: all var(--transition);
+            font-family: inherit;
+        }
+
+        .filter-btn:hover, .filter-btn.active {
+            border-color: var(--gold);
+            color: var(--navy);
+            background: var(--gold-muted);
+        }
+
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .article-card {
+            background: var(--cream);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .article-card:hover {
+            border-color: var(--gold);
+            box-shadow: var(--shadow-gold);
+            transform: translateY(-2px);
+        }
+
+        .article-card-banner {
+            height: 6px;
+            background: linear-gradient(90deg, var(--gold), var(--navy));
+        }
+
+        .article-card-body {
+            padding: 1.8rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .article-tag {
+            display: inline-block;
+            font-size: 0.65rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gold);
+            background: var(--gold-muted);
+            padding: 0.25rem 0.7rem;
+            border-radius: 4px;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            align-self: flex-start;
+        }
+
+        .article-card h3 {
+            font-size: 1.02rem;
+            font-weight: 600;
+            color: var(--navy);
+            line-height: 1.45;
+            margin-bottom: 0.6rem;
+        }
+
+        .article-card p {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            flex: 1;
+        }
+
+        .article-card-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1rem 1.8rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.78rem;
+            color: var(--text-secondary);
+        }
+
+        .article-source {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .article-source svg {
+            width: 14px;
+            height: 14px;
+            fill: #0077B5;
+        }
+
+        .read-more {
+            color: var(--gold);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .read-more svg {
+            width: 12px;
+            height: 12px;
+            stroke: var(--gold);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        /* ═══════════════════════════════════════
+           THOUGHT LEADERSHIP / SPEAKING
+           ═══════════════════════════════════════ */
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+
+        .topic-card {
+            padding: 2rem;
+            background: var(--white);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            transition: border-color var(--transition);
+        }
+
+        .topic-card:hover { border-color: var(--gold); }
+
+        .topic-card h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 0.6rem;
+        }
+
+        .topic-card p {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        .topic-tag {
+            display: inline-block;
+            font-size: 0.65rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gold);
+            background: var(--gold-muted);
+            padding: 0.25rem 0.7rem;
+            border-radius: 4px;
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        /* ═══════════════════════════════════════
+           TESTIMONIALS
+           ═══════════════════════════════════════ */
+        .testimonials {
+            background: var(--white);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .testimonial-card {
+            padding: 2.5rem;
+            background: var(--cream);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '\201C';
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--gold-muted);
+            position: absolute;
+            top: 0.5rem;
+            left: 1.5rem;
+            line-height: 1;
+        }
+
+        .testimonial-card blockquote {
+            font-size: 0.98rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            padding-top: 1rem;
+        }
+
+        .testimonial-author {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--navy);
+        }
+
+        .testimonial-role {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+
+        /* ═══════════════════════════════════════
+           CONTACT
+           ═══════════════════════════════════════ */
+        .contact {
+            background: var(--navy);
+            text-align: center;
+        }
+
+        .contact .section-title { color: var(--white); }
+
+        .contact-text {
+            color: var(--text-light);
+            font-size: 1.02rem;
+            max-width: 560px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.8;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.85rem 2rem;
+            border-radius: 6px;
+            font-size: 0.88rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all var(--transition);
+        }
+
+        .contact-link.primary {
+            background: var(--gold);
+            color: var(--navy);
+        }
+
+        .contact-link.primary:hover { background: var(--gold-light); }
+
+        .contact-link.secondary {
+            border: 1px solid rgba(201, 168, 76, 0.4);
+            color: var(--gold);
+        }
+
+        .contact-link.secondary:hover {
+            border-color: var(--gold);
+            background: var(--gold-hover);
+        }
+
+        .contact-link svg {
+            width: 16px;
+            height: 16px;
+            stroke: currentColor;
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        /* ═══════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════ */
+        footer {
+            background: var(--navy-deep);
+            padding: 3rem 2rem;
+            border-top: 1px solid rgba(201, 168, 76, 0.1);
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-left p {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .footer-social a {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid rgba(201, 168, 76, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition);
+        }
+
+        .footer-social a:hover {
+            border-color: var(--gold);
+            background: var(--gold-hover);
+        }
+
+        .footer-social a svg {
+            width: 14px;
+            height: 14px;
+            stroke: var(--gold);
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE
+           ═══════════════════════════════════════ */
+        @media (max-width: 900px) {
+            .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+            .expertise-columns { grid-template-columns: 1fr; }
+            .articles-grid { grid-template-columns: 1fr 1fr; }
+            .topics-grid { grid-template-columns: 1fr 1fr; }
+            .achievements-list { grid-template-columns: 1fr; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 640px) {
+            .nav-links { display: none; }
+            .hamburger { display: block; }
+            nav.open .nav-links {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: var(--navy-deep);
+                padding: 1.5rem 2rem;
+                gap: 1rem;
+                border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+            }
+            .hero-inner { padding: 7rem 1.5rem 4rem; }
+            .hero h1 { font-size: 2rem; }
+            .hero-meta { gap: 1.2rem; }
+            .hero-cta { flex-direction: column; }
+            .hero-cta .btn { justify-content: center; }
+            section { padding: 4rem 1.5rem; }
+            .articles-grid { grid-template-columns: 1fr; }
+            .topics-grid { grid-template-columns: 1fr; }
+            .about-stats { grid-template-columns: 1fr 1fr; gap: 1rem; }
+            .stat-card { padding: 1.2rem; }
+            .insights-header { flex-direction: column; align-items: flex-start; }
+        }
+
+        /* ═══════════════════════════════════════
+           ANIMATIONS
+           ═══════════════════════════════════════ */
+        @media (prefers-reduced-motion: no-preference) {
+            .fade-up {
+                opacity: 0;
+                transform: translateY(20px);
+                transition: opacity 0.6s ease, transform 0.6s ease;
+            }
+            .fade-up.visible {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav id="navbar">
+    <div class="nav-inner">
+        <a href="#" class="nav-brand">
+            <svg class="compass-icon" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="32" cy="32" r="28" stroke="#C9A84C" stroke-width="1.5" fill="none"/>
+                <circle cx="32" cy="32" r="4" fill="#C9A84C"/>
+                <path d="M32 4 L36 20 L32 16 L28 20 Z" fill="#C9A84C" opacity="0.9"/>
+                <path d="M60 32 L44 36 L48 32 L44 28 Z" fill="#C9A84C" opacity="0.9"/>
+                <path d="M32 60 L28 44 L32 48 L36 44 Z" fill="#C9A84C" opacity="0.7"/>
+                <path d="M4 32 L20 28 L16 32 L20 36 Z" fill="#C9A84C" opacity="0.7"/>
+                <line x1="12" y1="12" x2="24" y2="24" stroke="#C9A84C" stroke-width="0.75" opacity="0.4"/>
+                <line x1="52" y1="12" x2="40" y2="24" stroke="#C9A84C" stroke-width="0.75" opacity="0.4"/>
+                <line x1="12" y1="52" x2="24" y2="40" stroke="#C9A84C" stroke-width="0.75" opacity="0.4"/>
+                <line x1="52" y1="52" x2="40" y2="40" stroke="#C9A84C" stroke-width="0.75" opacity="0.4"/>
+            </svg>
+            <div class="nav-brand-text">
+                <span class="nav-brand-name">Javier Paredes</span>
+                <span class="nav-brand-domain">aerocxo.com</span>
+            </div>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#achievements">Impact</a></li>
+            <li><a href="#insights">Insights</a></li>
+            <li><a href="#perspectives">Perspectives</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" onclick="document.getElementById('navbar').classList.toggle('open')" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+    <div class="hero-inner">
+        <p class="hero-eyebrow">Aviation &amp; Airline Technology Executive</p>
+        <h1>Bridging airlines and technology<br><span class="accent">from strategy to delivery</span></h1>
+        <p class="hero-subtitle">
+            20+ years leading airline IT transformation — from network planning and revenue management to AI-driven retailing — across 50+ countries. The rare dual perspective of someone who has operated on both sides of the table.
+        </p>
+        <div class="hero-meta">
+            <div class="hero-meta-item">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Lausanne, Switzerland
+            </div>
+            <div class="hero-meta-item">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10A15.3 15.3 0 0112 2z"/></svg>
+                English · Spanish · French
+            </div>
+            <div class="hero-meta-item">
+                <svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+                Head of Consulting, Airline IT
+            </div>
+        </div>
+        <div class="hero-cta">
+            <a href="#insights" class="btn btn-primary">
+                <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                Read Insights
+            </a>
+            <a href="#contact" class="btn btn-outline">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                Get in Touch
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ ABOUT ═══════════ -->
+<section class="about" id="about">
+    <div class="section-inner">
+        <p class="section-label">About</p>
+        <div class="about-grid">
+            <div class="about-text">
+                <h2 class="section-title">The dual perspective</h2>
+                <p>
+                    Most professionals in airline technology have built their careers on one side of the table — either within an airline or at a technology vendor. I have done both, and that combination shapes everything I bring to a programme.
+                </p>
+                <p>
+                    At Iberia and within the IAG group, I worked at the heart of airline operations — understanding the pressures, constraints, and priorities that drive technology decisions from the business side. At Sabre, I lead a global consulting practice delivering complex transformation programmes for airlines on every continent.
+                </p>
+                <p>
+                    This dual perspective means I can anticipate where strategy meets operational reality, where a vendor's solution roadmap aligns or diverges from an airline's actual needs, and where the real risks in a transformation programme lie — before they surface.
+                </p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card fade-up">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Years in aviation technology</div>
+                </div>
+                <div class="stat-card fade-up">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Countries with delivery experience</div>
+                </div>
+                <div class="stat-card fade-up">
+                    <div class="stat-number">40+</div>
+                    <div class="stat-label">Person global practice led</div>
+                </div>
+                <div class="stat-card fade-up">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Languages (EN · ES · FR)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ EXPERTISE ═══════════ -->
+<section class="expertise" id="expertise">
+    <div class="section-inner">
+        <p class="section-label">Expertise</p>
+        <h2 class="section-title">What I do</h2>
+        <p class="section-intro">
+            A career built across functional disciplines and aviation-specific domains — connecting strategic intent to operational delivery.
+        </p>
+
+        <div class="expertise-columns">
+            <!-- Functional Expertise -->
+            <div>
+                <div class="expertise-column-title">Functional Expertise</div>
+                <div class="expertise-list">
+                    <div class="expertise-item fade-up">
+                        <h3>Strategy</h3>
+                        <p>Defining technology roadmaps and transformation strategies that align with airline commercial objectives, fleet plans, and network ambitions.</p>
+                    </div>
+                    <div class="expertise-item fade-up">
+                        <h3>Consulting</h3>
+                        <p>Leading large-scale advisory engagements from assessment through implementation — translating complex requirements into actionable programmes with clear governance.</p>
+                    </div>
+                    <div class="expertise-item fade-up">
+                        <h3>Technology &amp; AI-Led Business Transformation</h3>
+                        <p>Driving end-to-end technology change programmes underpinned by emerging AI capabilities — from platform modernisation to AI-native retailing and intelligent operations.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Domain Expertise -->
+            <div>
+                <div class="expertise-column-title">Domain Expertise</div>
+                <div class="expertise-list">
+                    <div class="expertise-item fade-up">
+                        <h3>Network Planning</h3>
+                        <p>Technology and process optimisation for route development, schedule design, and fleet assignment — connecting commercial strategy to operational planning systems.</p>
+                    </div>
+                    <div class="expertise-item fade-up">
+                        <h3>Modern Airline Retailing</h3>
+                        <p>Guiding airlines through the shift from legacy distribution to dynamic, offer-based retailing — encompassing NDC, ONE Order, OOSD, and omnichannel strategies.</p>
+                    </div>
+                    <div class="expertise-item fade-up">
+                        <h3>Revenue Management</h3>
+                        <p>Optimising commercial performance through pricing, inventory, and demand forecasting systems — bridging traditional RM with modern offer optimisation approaches.</p>
+                    </div>
+                    <div class="expertise-item fade-up">
+                        <h3>Mergers &amp; Acquisitions</h3>
+                        <p>Technology harmonisation following airline mergers and group consolidation — aligning platforms, data, processes, and teams across distinct operational cultures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ ACHIEVEMENTS ═══════════ -->
+<section class="achievements" id="achievements">
+    <div class="section-inner">
+        <p class="section-label" style="color: var(--gold);">Impact</p>
+        <h2 class="section-title">Selected achievements</h2>
+        <p class="section-intro">
+            A record of delivery across some of the industry's most consequential transformation programmes.
+        </p>
+        <div class="achievements-list">
+            <div class="achievement-item fade-up">
+                <div class="a-metric">Global Practice Leadership</div>
+                <p>Built and lead a 40+ person consulting practice at Sabre, delivering airline IT transformation programmes across 50+ countries with consistent client retention and portfolio growth.</p>
+            </div>
+            <div class="achievement-item fade-up">
+                <div class="a-metric">Air India Transformation</div>
+                <p>Key contributor to one of aviation's most watched technology transformations — supporting Air India's modernisation programme as the airline repositions following the Tata Group acquisition.</p>
+            </div>
+            <div class="achievement-item fade-up">
+                <div class="a-metric">IAG Group Programmes</div>
+                <p>Contributed to technology initiatives within the IAG group, working across British Airways and Iberia — navigating the complexities of multi-airline group technology governance.</p>
+            </div>
+            <div class="achievement-item fade-up">
+                <div class="a-metric">Avianca / Abra Group</div>
+                <p>Engaged in transformation strategy for the Abra Group, applying post-merger integration expertise to one of Latin America's most significant airline consolidation programmes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ INSIGHTS / ARTICLES HUB ═══════════ -->
+<section class="insights" id="insights">
+    <div class="section-inner">
+        <div class="insights-header">
+            <div>
+                <p class="section-label">Insights</p>
+                <h2 class="section-title">Articles &amp; White Papers</h2>
+                <p class="section-intro">
+                    Perspectives on airline technology transformation, AI in aviation, and the future of retailing — originally published on LinkedIn.
+                </p>
+            </div>
+            <div class="insights-filters">
+                <button class="filter-btn active" onclick="filterArticles('all')">All</button>
+                <button class="filter-btn" onclick="filterArticles('article')">Articles</button>
+                <button class="filter-btn" onclick="filterArticles('whitepaper')">White Papers</button>
+                <button class="filter-btn" onclick="filterArticles('opinion')">Opinion</button>
+            </div>
+        </div>
+
+        <div class="articles-grid" id="articlesGrid">
+            <!-- Article 1 — Placeholder -->
+            <a href="#" class="article-card fade-up" data-category="article" target="_blank" rel="noopener">
+                <div class="article-card-banner"></div>
+                <div class="article-card-body">
+                    <span class="article-tag">Article</span>
+                    <h3>Why Most PSS Migrations Fail — And What Airlines Can Do Differently</h3>
+                    <p>A candid look at the common patterns that derail large-scale passenger service system transitions, drawn from two decades on both sides of the engagement.</p>
+                </div>
+                <div class="article-card-footer">
+                    <div class="article-source">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.73a1.77 1.77 0 110-3.54 1.77 1.77 0 010 3.54zM20 19h-3v-5.6c0-3.37-4-3.12-4 0V19h-3V8h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/></svg>
+                        LinkedIn
+                    </div>
+                    <div class="read-more">
+                        Read <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Article 2 — Placeholder -->
+            <a href="#" class="article-card fade-up" data-category="whitepaper" target="_blank" rel="noopener">
+                <div class="article-card-banner"></div>
+                <div class="article-card-body">
+                    <span class="article-tag">White Paper</span>
+                    <h3>The Offer &amp; Order Transition: From Industry Vision to Implementation Reality</h3>
+                    <p>Moving beyond conference slides — a practitioner's framework for airlines navigating the shift from legacy PNR-centric operations to offer- and order-based retailing.</p>
+                </div>
+                <div class="article-card-footer">
+                    <div class="article-source">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.73a1.77 1.77 0 110-3.54 1.77 1.77 0 010 3.54zM20 19h-3v-5.6c0-3.37-4-3.12-4 0V19h-3V8h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/></svg>
+                        LinkedIn
+                    </div>
+                    <div class="read-more">
+                        Read <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Article 3 — Placeholder -->
+            <a href="#" class="article-card fade-up" data-category="opinion" target="_blank" rel="noopener">
+                <div class="article-card-banner"></div>
+                <div class="article-card-body">
+                    <span class="article-tag">Opinion</span>
+                    <h3>AI in Aviation: Beyond the Hype Cycle</h3>
+                    <p>Separating genuine AI-driven transformation in airline operations from vendor marketing — where the technology actually delivers value today, and where it remains aspirational.</p>
+                </div>
+                <div class="article-card-footer">
+                    <div class="article-source">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.73a1.77 1.77 0 110-3.54 1.77 1.77 0 010 3.54zM20 19h-3v-5.6c0-3.37-4-3.12-4 0V19h-3V8h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/></svg>
+                        LinkedIn
+                    </div>
+                    <div class="read-more">
+                        Read <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Article 4 — Placeholder -->
+            <a href="#" class="article-card fade-up" data-category="article" target="_blank" rel="noopener">
+                <div class="article-card-banner"></div>
+                <div class="article-card-body">
+                    <span class="article-tag">Article</span>
+                    <h3>Post-Merger Technology Integration: Lessons from Airline Group Consolidation</h3>
+                    <p>What actually happens to IT platforms, teams, and governance when airlines merge — practical lessons from programmes spanning multiple carriers and continents.</p>
+                </div>
+                <div class="article-card-footer">
+                    <div class="article-source">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.73a1.77 1.77 0 110-3.54 1.77 1.77 0 010 3.54zM20 19h-3v-5.6c0-3.37-4-3.12-4 0V19h-3V8h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/></svg>
+                        LinkedIn
+                    </div>
+                    <div class="read-more">
+                        Read <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Article 5 — Placeholder -->
+            <a href="#" class="article-card fade-up" data-category="whitepaper" target="_blank" rel="noopener">
+                <div class="article-card-banner"></div>
+                <div class="article-card-body">
+                    <span class="article-tag">White Paper</span>
+                    <h3>Revenue Management in the Age of Dynamic Offers</h3>
+                    <p>How traditional revenue management systems and practices must evolve as airlines move toward continuous pricing and dynamic offer generation.</p>
+                </div>
+                <div class="article-card-footer">
+                    <div class="article-source">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.73a1.77 1.77 0 110-3.54 1.77 1.77 0 010 3.54zM20 19h-3v-5.6c0-3.37-4-3.12-4 0V19h-3V8h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/></svg>
+                        LinkedIn
+                    </div>
+                    <div class="read-more">
+                        Read <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Article 6 — Placeholder -->
+            <a href="#" class="article-card fade-up" data-category="article" target="_blank" rel="noopener">
+                <div class="article-card-banner"></div>
+                <div class="article-card-body">
+                    <span class="article-tag">Article</span>
+                    <h3>Network Planning Technology: The Overlooked Transformation Frontier</h3>
+                    <p>While airlines invest heavily in retailing and distribution technology, network planning systems remain a critical — and often underinvested — competitive lever.</p>
+                </div>
+                <div class="article-card-footer">
+                    <div class="article-source">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 0H5a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5V5a5 5 0 00-5-5zM8 19H5V8h3v11zM6.5 6.73a1.77 1.77 0 110-3.54 1.77 1.77 0 010 3.54zM20 19h-3v-5.6c0-3.37-4-3.12-4 0V19h-3V8h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/></svg>
+                        LinkedIn
+                    </div>
+                    <div class="read-more">
+                        Read <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ PERSPECTIVES / SPEAKING ═══════════ -->
+<section class="perspectives" id="perspectives">
+    <div class="section-inner">
+        <p class="section-label">Perspectives</p>
+        <h2 class="section-title">Areas of focus</h2>
+        <p class="section-intro">
+            Themes I explore and contribute to across the aviation technology landscape.
+        </p>
+        <div class="topics-grid">
+            <div class="topic-card fade-up">
+                <span class="topic-tag">Industry</span>
+                <h3>The Offer &amp; Order Transition</h3>
+                <p>What airlines actually need to move from legacy PSS-centric operations to offer- and order-based retailing — beyond the conference rhetoric, into implementation reality.</p>
+            </div>
+            <div class="topic-card fade-up">
+                <span class="topic-tag">Technology</span>
+                <h3>AI-Native Retailing</h3>
+                <p>How artificial intelligence is reshaping airline commercial systems — from dynamic offer creation to conversational booking interfaces and predictive customer service.</p>
+            </div>
+            <div class="topic-card fade-up">
+                <span class="topic-tag">Strategy</span>
+                <h3>Bridging Business and Technology</h3>
+                <p>The persistent gap between airline business strategy and technology execution — and how domain-fluent leadership closes it in transformation programmes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ TESTIMONIALS ═══════════ -->
+<section class="testimonials" id="testimonials">
+    <div class="section-inner">
+        <p class="section-label">Endorsements</p>
+        <h2 class="section-title">What colleagues say</h2>
+        <p class="section-intro">
+            Perspectives from professionals who have worked alongside me. <em style="color: var(--text-light); font-size: 0.9rem;">(Replace with actual testimonials)</em>
+        </p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card fade-up">
+                <blockquote>
+                    Javier brings a rare combination of airline operational understanding and technology delivery expertise. His ability to see both sides of a programme — the airline's priorities and the vendor's capabilities — makes him exceptionally effective in complex engagements.
+                </blockquote>
+                <div class="testimonial-author">Senior Airline Executive</div>
+                <div class="testimonial-role">Name and title to be added</div>
+            </div>
+            <div class="testimonial-card fade-up">
+                <blockquote>
+                    What sets Javier apart is his pragmatism. In an industry full of ambitious roadmaps and ambitious timelines, he focuses on what can actually be delivered — and then delivers it. That credibility is hard to find.
+                </blockquote>
+                <div class="testimonial-author">Technology Partner</div>
+                <div class="testimonial-role">Name and title to be added</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ CONTACT ═══════════ -->
+<section class="contact" id="contact">
+    <div class="section-inner">
+        <p class="section-label" style="color: var(--gold);">Connect</p>
+        <h2 class="section-title">Let's talk</h2>
+        <p class="contact-text">
+            I welcome conversations about airline technology transformation, industry perspectives, and opportunities for collaboration.
+        </p>
+        <div class="contact-links">
+            <a href="https://www.linkedin.com/in/javierparedestrejo/" class="contact-link primary" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+                LinkedIn
+            </a>
+            <a href="mailto:javierparedes@aerocxo.com" class="contact-link secondary">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                javierparedes@aerocxo.com
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+    <div class="footer-inner">
+        <div class="footer-left">
+            <p>&copy; 2026 Javier Paredes · aerocxo.com</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://www.linkedin.com/in/javierparedestrejo/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 6a2 2 0 100-4 2 2 0 000 4z"/></svg>
+            </a>
+            <a href="mailto:javierparedes@aerocxo.com" aria-label="Email">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- ═══════════ JAVASCRIPT ═══════════ -->
+<script>
+    // Mobile nav toggle
+    document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+            document.getElementById('navbar').classList.remove('open');
+        });
+    });
+
+    // Nav background on scroll
+    window.addEventListener('scroll', () => {
+        const nav = document.getElementById('navbar');
+        nav.style.background = window.scrollY > 50
+            ? 'rgba(15, 27, 51, 0.98)'
+            : 'rgba(27, 42, 74, 0.97)';
+    });
+
+    // Active nav link highlighting
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop - 100;
+            if (window.scrollY >= sectionTop) {
+                current = section.getAttribute('id');
+            }
+        });
+        navLinks.forEach(link => {
+            link.classList.remove('active');
+            if (link.getAttribute('href') === '#' + current) {
+                link.classList.add('active');
+            }
+        });
+    });
+
+    // Scroll-triggered fade-up animations
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Article filter functionality
+    function filterArticles(category) {
+        const cards = document.querySelectorAll('.article-card');
+        const buttons = document.querySelectorAll('.filter-btn');
+
+        buttons.forEach(btn => btn.classList.remove('active'));
+        event.target.classList.add('active');
+
+        cards.forEach(card => {
+            if (category === 'all' || card.dataset.category === category) {
+                card.style.display = '';
+                requestAnimationFrame(() => {
+                    card.classList.remove('visible');
+                    requestAnimationFrame(() => card.classList.add('visible'));
+                });
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
